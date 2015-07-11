@@ -1,1 +1,1 @@
-Wiki current for v0.0.3
+Wiki build for EconomyLite **v0.0.3**
