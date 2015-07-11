@@ -1,6 +1,9 @@
 Commands are essential to EconomyLite. Here is a list of commands and what they do:
 
-**Permissions are currently not implemented**
+**Permissions are currently not implemented**   
+   
+  
+
 
 `/balance` **-** Shows the balance of your account
 > **Permission:** None
