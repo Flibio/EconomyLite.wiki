@@ -3,3 +3,4 @@ EconomyLite is a plugin made for [**Sponge**](https://spongepowered.org/). It is
 ### Pages: 
 * [**Commands & Permissions**](https://github.com/Flibio/EconomyLite/wiki/Commands)
 * [**Configuration**](https://github.com/Flibio/EconomyLite/wiki/Configuration)
+* [**Events**](https://github.com/Flibio/EconomyLite/wiki/Events)
