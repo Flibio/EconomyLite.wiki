@@ -1,1 +1,1 @@
-Wiki built for EconomyLite **v0.0.4**
+Wiki built for EconomyLite **v0.0.5**
