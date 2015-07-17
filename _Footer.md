@@ -1,1 +1,1 @@
-**EconomyLite** by _Flibio_
+View on [Sponge](https://forums.spongepowered.org/t/economy-economylite-v0-0-5/7045)
