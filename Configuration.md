@@ -4,6 +4,8 @@ EconomyLite is build to be modular and configurable. The configuration file is f
 
 `Currency-Singular` **:** The singular name of the currency
 
+`Scoreboard` **:** Set to enabled/disabled based on if you want a scoreboard to be displayed to players stating their current balance
+
 **MySQL Options:**
 
   `enabled` **:** Decided if EconomyLite will store data via MySQL or a local file
