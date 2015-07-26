@@ -6,7 +6,6 @@
 
 [**Events**](https://github.com/Flibio/EconomyLite/wiki/Events)
 
-<br>
 
 ###Other Links
 
