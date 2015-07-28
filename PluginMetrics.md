@@ -14,3 +14,7 @@ EconomyLite utilizes Hidendra's [**Plugin Metrics**](http://mcstats.org/) system
  - PluginMetrics Version
  - Minecraft Version
  - Server Software(Sponge/Bukkit/Spigot)
+
+<br>
+
+![EconomyLite Plugin Metrics](http://i.mcstats.org/EconomyLite/Global+Statistics.png)
