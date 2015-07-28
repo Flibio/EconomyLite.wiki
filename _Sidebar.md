@@ -1,1 +1,20 @@
-Wiki built for EconomyLite **v0.0.5**
+###Wiki Pages
+
+[**Commands & Permissions**](https://github.com/Flibio/EconomyLite/wiki/Commands)
+
+[**Configuration**](https://github.com/Flibio/EconomyLite/wiki/Configuration)
+
+[**Events**](https://github.com/Flibio/EconomyLite/wiki/Events)
+
+[**Developer API**](https://github.com/Flibio/EconomyLite/wiki/API)
+
+[**Plugin Metrics**](https://github.com/Flibio/EconomyLite/wiki/PluginMetrics)
+
+[**Update Notifier**](https://github.com/Flibio/EconomyLite/wiki/Updates)
+
+
+###Other Links
+
+[**Sponge**](https://forums.spongepowered.org/t/v0-0-5-economylite-fully-customizable-economy-plugin/7045)
+
+[**Bugs & Feature Suggestions**](https://github.com/Flibio/EconomyLite/issues)
