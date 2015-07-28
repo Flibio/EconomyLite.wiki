@@ -6,15 +6,10 @@ EconomyLite is build to be modular and configurable. The configuration file is f
 
 `Scoreboard` **:** Set to enabled/disabled based on if you want a scoreboard to be displayed to players stating their current balance
 
-
-`Businesses` **:** Set to enabled/disabled based on if you want to allow businesses to function in EconomyLite
-
-`PluginMetrics` **:** Set to enabled/disabled based on if you want to allow EconomyLite to send anonymous usage data with [**PluginMetrics**](http://mcstats.org/learn-more/)
-
 **MySQL Options:**
 
-  `enabled` **:** Decides if EconomyLite will store data via MySQL or a local file
-  
+  `enabled` **:** Decided if EconomyLite will store data via MySQL or a local file
+
   `hostname` **:** The hostname of the MySQL Server
 
   `port` **:** The port of the MySQL server
