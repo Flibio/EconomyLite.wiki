@@ -31,3 +31,11 @@ EconomyLite is available to download now! Grab the latest release [**here!**](ht
 ***
 
 Having an issue with EconomyLite? Found a bug? View the issue tracker on GitHub [**here!**](https://github.com/Flibio/EconomyLite/issues).
+
+<br>
+
+###Metrics
+
+***
+
+![EconomyLite Plugin Metrics](http://i.mcstats.org/EconomyLite/Global+Statistics.png)
