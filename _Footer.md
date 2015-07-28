@@ -1,1 +1,1 @@
-View on [Sponge](https://forums.spongepowered.org/t/economy-economylite-v0-0-5/7045)
+**Current EconomyLite Revision:** v1.0.0
