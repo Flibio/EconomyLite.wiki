@@ -11,4 +11,6 @@ EconomyLite utilizes Hidendra's [**Plugin Metrics**](http://mcstats.org/) system
  - Server Location(Country)
  - Server Authentication Mode
  - Plugin Version
- - PluginMetrics version
+ - PluginMetrics Version
+ - Minecraft Version
+ - Server Software(Sponge/Bukkit/Spigot)
