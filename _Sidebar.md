@@ -6,12 +6,15 @@
 
 [**Events**](https://github.com/Flibio/EconomyLite/wiki/Events)
 
+<<<<<<< HEAD
 [**Developer API**](https://github.com/Flibio/EconomyLite/wiki/API)
 
 [**Plugin Metrics**](https://github.com/Flibio/EconomyLite/wiki/PluginMetrics)
 
 [**Update Notifier**](https://github.com/Flibio/EconomyLite/wiki/Updates)
 
+=======
+>>>>>>> origin/master
 
 ###Other Links
 
