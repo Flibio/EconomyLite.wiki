@@ -30,4 +30,6 @@ EconomyLite provides a developer API which can be used to create plugins that ho
     }
     
 ---
-The full documentation for the API is coming soon.
+To view all of the methods available through the EconomyLite API, view the JavaDocs by clicking the link below:
+
+**View the EconomyLite JavaDocs [here](http://flibio.github.io/EconomyLite/).**
