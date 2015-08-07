@@ -83,3 +83,10 @@ Commands are essential to EconomyLite. Here is a list of commands and what they 
  
 
 **Permission:** `econ.business.transfer`
+
+<br>
+
+`/business owners {business name}` - Used to view the owners of a business. You must be an owner of the business to run this command.
+ 
+
+**Permission:** `econ.business.owners`
