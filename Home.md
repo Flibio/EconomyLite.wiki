@@ -44,4 +44,4 @@ Having an issue with EconomyLite? Found a bug? View the issue tracker on GitHub 
 
 ***
 
-[**Support me by becoming a Patron!**](https://www.patreon.com/Flibio?ty=h)
+If you like my work, and would like to see more of it, please consider [**supporting me!**](https://www.patreon.com/Flibio?ty=h)
