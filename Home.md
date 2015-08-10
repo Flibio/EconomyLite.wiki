@@ -39,3 +39,9 @@ Having an issue with EconomyLite? Found a bug? View the issue tracker on GitHub 
 ***
 
 ![EconomyLite Plugin Metrics](http://i.mcstats.org/EconomyLite/Global+Statistics.png)
+
+###Donations
+
+***
+
+[**Support me by becoming a Patron!**](https://www.patreon.com/Flibio?ty=h)
