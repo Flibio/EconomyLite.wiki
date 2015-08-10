@@ -18,3 +18,5 @@
 [**Sponge**](https://forums.spongepowered.org/t/v0-0-5-economylite-fully-customizable-economy-plugin/7045)
 
 [**Bugs & Feature Suggestions**](https://github.com/Flibio/EconomyLite/issues)
+
+[**Donations**](https://www.patreon.com/Flibio?ty=h)
