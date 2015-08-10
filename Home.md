@@ -44,4 +44,4 @@ Having an issue with EconomyLite? Found a bug? View the issue tracker on GitHub 
 
 ***
 
-If you like my work, and would like to see more of it, please consider [**supporting me!**](https://www.patreon.com/Flibio?ty=h)
+If you like my work, and would like to help me to create more plugins at a faster rate, please consider [**supporting me!**](https://www.patreon.com/Flibio?ty=h)
