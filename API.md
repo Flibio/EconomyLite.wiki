@@ -3,7 +3,34 @@
 **Requires EconomyLite v1.0.0 or greater**
 
 <br>
-EconomyLite provides a developer API which can be used to create plugins that hook into EconomyLite. <u>Be sure to include the EconomyLite as an external JAR in your project.</u> To start using to developer API, read the following example:
+EconomyLite provides a developer API which can be used to create plugins that hook into EconomyLite. 
+
+<p>
+EconomyLite uses [**JitPack**](https://jitpack.io/) to allow you to add EconomyLite as a Maven dependency. To get started you need to add JitPack as a repository in your pom.xml:
+
+
+	<repository>
+	    <id>jitpack.io</id>
+	    <url>https://jitpack.io</url>
+	</repository>
+
+
+Next you will want to add EconomyLite as a dependency:
+
+
+	<dependency>
+	    <groupId>com.github.Flibio</groupId>
+	    <artifactId>EconomyLite</artifactId>
+	    <version>RELEASE</version>
+	</dependency>
+
+
+**NOTE:** If you would like to use a specific version of the API, substitute release for that version number. An example would be to substitute `RELEASE` for `v1.0.2`.
+
+***
+
+<br>
+To start using to developer API, read the following example:
 
     //required-after is essential! - It lets Sponge know to load this plugin after EconomyLite has loaded
     @Plugin(id = "Example", name = "Example Plugin", version = "1.0", dependencies = "required-after:EconomyLite")
