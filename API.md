@@ -25,7 +25,7 @@ Next you will want to add EconomyLite as a dependency:
 	</dependency>
 
 
-**NOTE:** If you would like to use a specific version of the API, substitute release for that version number. An example would be to substitute `RELEASE` for `v1.0.2`.
+**NOTE:** If you would like to use a specific version of the API, substitute `RELEASE` for that version number. An example would be to substitute `RELEASE` for `v1.0.2`. If you don't substitute `RELEASE` for a specific version number, Maven will automatically grab the latest file from GitHub(Recommended).
 
 ***
 
