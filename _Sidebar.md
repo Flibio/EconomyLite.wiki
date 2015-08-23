@@ -19,6 +19,6 @@
 
 [**Bugs & Feature Suggestions**](https://github.com/Flibio/EconomyLite/issues)
 
-[**Twitter**](twitter.com/theflibio)
+[**Twitter**](http://twitter.com/theflibio)
 
 [**Support Me**](http://flibio.weebly.com/support-me.html)
