@@ -19,4 +19,6 @@
 
 [**Bugs & Feature Suggestions**](https://github.com/Flibio/EconomyLite/issues)
 
-[**Donations**](https://www.patreon.com/Flibio?ty=h)
+[**Twitter**](twitter.com/theflibio)
+
+[**Support Me**](http://flibio.weebly.com/support-me.html)
