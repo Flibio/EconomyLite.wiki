@@ -1,1 +1,1 @@
-**Current EconomyLite Revision:** v1.0.2
+**Current EconomyLite Revision:** v1.0.3
