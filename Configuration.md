@@ -9,7 +9,7 @@ EconomyLite is build to be modular and configurable. The configuration file is f
 
 `Businesses` **:** Set to enabled/disabled based on if you want to allow businesses to function in EconomyLite
 
-`PluginMetrics` **:** Set to enabled/disabled based on if you want to allow EconomyLite to send anonymous usage data with [**PluginMetrics**](http://mcstats.org/learn-more/)
+`Statistics` **:** Set to enabled/disabled based on if you want to allow EconomyLite to send anonymous statistic data to [**flibio.net**](http://flibio.net)
 
 **MySQL Options:**
 
