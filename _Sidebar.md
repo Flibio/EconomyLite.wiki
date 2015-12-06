@@ -8,7 +8,7 @@
 
 [**Developer API**](https://github.com/Flibio/EconomyLite/wiki/API)
 
-[**Plugin Metrics**](https://github.com/Flibio/EconomyLite/wiki/PluginMetrics)
+[**Plugin Statistics**](https://github.com/Flibio/EconomyLite/wiki/Plugin-Statistics)
 
 [**Update Notifier**](https://github.com/Flibio/EconomyLite/wiki/Updates)
 
