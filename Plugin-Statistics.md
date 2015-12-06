@@ -10,4 +10,4 @@ EconomyLite utilizes a custom plugin statistics system. The system sends anonymo
 
 **Disclaimer:**
 
-The data sent is only used to display statistics about EconomyLite. The data is _not_ used in any other way. The data is _never_ revealed to parties other than [**flibio.net**](http://flibio.net/).
+The data sent is _only_ used to display statistics about EconomyLite. The data is _not_ used in any other way. The data is _never_ revealed to parties other than [**flibio.net**](http://flibio.net/).
