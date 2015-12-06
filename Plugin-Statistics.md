@@ -1,5 +1,5 @@
 #Plugin Statistics
-EconomyLite utilizes a custom plugin statistics system as of v1.0.7. The system sends anonymous usage data to [**flibio.net**](http://flibio.net/). If you wish to opt-out, open the config file found in `config/EconomyLite/config.conf` and set `Statistics` to `disabled`. 
+EconomyLite utilizes a custom plugin statistics system as of `v1.0.7`. The system sends anonymous usage data to [**flibio.net**](http://flibio.net/). If you wish to opt-out, open the config file found in `config/EconomyLite/config.conf` and set `Statistics` to `disabled`. 
 
 **The following data is sent anonymously to [**flibio.net**](http://flibio.net/):**
 
