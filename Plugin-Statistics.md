@@ -6,8 +6,8 @@ EconomyLite utilizes a custom plugin statistics system. The system sends anonymo
  - Server IP (Used to identify server)
  - Amount of players online
 
-The sent data is only used to display statistics about EconomyLite. The data is _not_ used in any other way.
-
 <br>
 
-Live statistics image coming soon
+**Disclaimer:**
+
+The data sent is only used to display statistics about EconomyLite. The data is _not_ used in any other way. The data is _never_ revealed to parties other than [**flibio.net**](http://flibio.net/).
