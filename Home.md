@@ -38,7 +38,7 @@ Having an issue with EconomyLite? Found a bug? View the issue tracker on GitHub 
 
 ***
 
-![EconomyLite Plugin Metrics](http://i.mcstats.org/EconomyLite/Global+Statistics.png)
+![EconomyLite Statistics](http://flibio.net/economylite/stats_img.php)
 
 ###Donations
 
