@@ -38,13 +38,16 @@ To start using to developer API, read the following example:
     	
     	@Inject
     	public Logger logger;
+
+        @Inject
+    	public Game game;
     	
     	public EconomyLiteAPI economy;
     	
     	@Subscribe
-    	public void onServerInitialize(InitializationEvent event) {
+    	public void onServerInitialize(GameInitializationEvent event) {
     		//Attempt to retrieve the EconomyLiteAPI
-    		Optional<EconomyLiteAPI> economyAPI = event.getGame().getServiceManager().provide(EconomyLiteAPI.class);
+    		Optional<EconomyLiteAPI> economyAPI = game.getServiceManager().provide(EconomyLiteAPI.class);
     		//Check if it is present
     		if(economyAPI.isPresent()) {
     			//EconomyAPI loaded successfully!
