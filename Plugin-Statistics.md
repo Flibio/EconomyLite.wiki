@@ -6,7 +6,7 @@ EconomyLite utilizes a custom plugin statistics system as of `v1.0.7`. The syste
  - Server IP (Used to identify server)
  - Amount of players online
 
-<br>
+![EconomyLite Statistics](http://flibio.net/economylite/stats_img.php)
 
 **Disclaimer:**
 
