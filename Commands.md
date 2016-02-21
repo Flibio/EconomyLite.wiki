@@ -14,6 +14,12 @@ Commands are essential to EconomyLite. Here is a list of commands and what they 
 
 <br>
 
+`/playerbalance {player name}` **-** Gets the balance of another players. Works in the console.
+
+ **Permission:** `econ.playerbalance`
+
+<br>
+
 ##Administrative Commands
 
 `/econ add|remove {amount} {player name}` **-** Add or removes currency from a player.
