@@ -8,10 +8,7 @@ EconomyLite is build to be modular and configurable. The configuration file is f
 
 `Scoreboard` **:** Set to enabled/disabled based on if you want a scoreboard to be displayed to players stating their current balance
 
-
 `Businesses` **:** Set to enabled/disabled based on if you want to allow businesses to function in EconomyLite
-
-`Statistics` **:** Set to enabled/disabled based on if you want to allow EconomyLite to send anonymous statistic data to [**flibio.net**](http://flibio.net)
 
 **MySQL Options:**
 
