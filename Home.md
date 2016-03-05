@@ -1,4 +1,4 @@
-# EconomyLite
+# EconomyLite [![License](https://img.shields.io/github/license/Flibio/EconomyLite.svg?style=flat-square)]() [![Downloads](https://img.shields.io/github/downloads/flibio/economylite/total.svg?style=flat-square)](https://github.com/Flibio/EconomyLite/releases) [![Issues](https://img.shields.io/github/issues/Flibio/EconomyLite.svg?style=flat-square)](http://www.github.com/Flibio/EconomyLite/issues/)
 
 EconomyLite is a plugin made for [**Sponge**](https://spongepowered.org/). It is fully modular, with simple permissions and commands for ease of use. EconomyLite is fully released, but new releases are always being developed.
 
